@@ -1,23 +1,22 @@
 # MinTay Events — Placeholders To Replace
 
 This site was built with **no real photography or business details available in the repo**
-(the `./images` folder was empty at build time), so it ships with elegant CSS-generated
-fallback frames wherever a photo is expected. Everything below must be replaced before
-launch.
+(the `./images` folder was empty at build time). Every image file currently in `/images`
+is a **generated placeholder graphic** — a black/gold branded frame with an icon and label
+(e.g. "Chandelier Ceiling / Photography Placeholder"), not a real photo. The HTML/CSS also
+has a built-in fallback: if any of these files is ever missing entirely, the section shows
+a styled gold-bordered label instead of a broken image, so the site never looks broken —
+but every file below still needs to be replaced with real photography before launch.
 
-## 1. Images (drop into `/images` using these exact filenames)
-
-The HTML/CSS already reference these paths. If a file is missing, the section
-automatically shows a styled gold-bordered placeholder label instead of a broken image —
-so the site never looks broken, but you should still add real photography.
+## 1. Images (replace these exact files in `/images`)
 
 | Filename | Used in | Recommended size / orientation |
 |---|---|---|
-| `images/hero-ballroom.jpg` | Hero background | Wide/landscape, ~2400×1350px, black draped ceiling + chandelier |
+| `images/hero-ballroom.jpg` | Hero background | Wide/landscape, ~2400×1350px, black draped ceiling + chandelier. Currently a plain gradient (no label baked in) since the real hero headline sits on top of it. |
 | `images/about-styling.jpg` | About section side image | Portrait, ~1200×1500px |
 | `images/gallery-1.jpg` … `images/gallery-8.jpg` | Portfolio grid + lightbox | Portrait, ~1200×1500px each (draping, chandeliers, lounge seating, bar activation) |
-| `images/owner.jpg` | Contact section background (founder portrait) | Portrait or square, ≥1600px tall. Keep the face in the **upper-right two-thirds** of the frame — on desktop the image is right-aligned and text sits on a dark gradient at the left; on mobile it's top-aligned with text below on a dark gradient. Avoid putting the face in the bottom-left. |
-| `images/og-image.jpg` | Open Graph / social share preview | Landscape, exactly 1200×630px |
+| `images/owner.jpg` | Contact section background (founder portrait) | Portrait or square, ≥1600px tall. Keep the face in the **upper-right two-thirds** of the frame — on desktop the image is right-aligned and text sits on a dark gradient at the left; on mobile it's top-aligned with text below on a dark gradient. Avoid putting the face in the bottom-left. Currently a plain gradient (no label baked in) since the real contact copy sits on top of it. |
+| `images/og-image.jpg` | Open Graph / social share preview | Landscape, exactly 1200×630px. Currently a branded "MinTay Events" text card — functional as a temporary share image, but a real event photo is stronger. |
 
 Optimise all images (compress, serve as `.jpg` or `.webp`, ideally < 300KB each) before
 upload — gallery images are lazy-loaded but should still be lightweight.
